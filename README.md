@@ -30,5 +30,8 @@ After refactoring, the order management system should have separate components f
 - order placement,
 - invoice generation,
 - and notification handling.
+<img width="1614" height="3645" alt="Visitor Design Pattern" src="https://github.com/user-attachments/assets/c03687cc-081b-460b-8d5a-c354dd488760" />
 
 This results in a cleaner and more modular design that is easier to understand, test, maintain, and expand.
+
+![Uploading Visitor Design Pattern.png…]()
